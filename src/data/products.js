@@ -1,0 +1,148 @@
+const products = [
+  {
+    id: "p-1",
+    name: "Wireless Bluetooth Earbuds",
+    price: 12.99,
+    originalPrice: 39.99,
+    rating: 4.6,
+    sold: 2300,
+    image: "https://images.unsplash.com/photo-1572569979132-b4f10c9ec185?w=400&h=400&fit=crop&auto=format",
+    category: "Electronics",
+    description:
+      "Compact wireless earbuds with noise isolation, touch controls, and up to 20 hours of battery life with the charging case.",
+  },
+  {
+    id: "p-2",
+    name: "Oversized Knit Sweater",
+    price: 15.49,
+    originalPrice: 32.0,
+    rating: 4.3,
+    sold: 980,
+    image: "https://images.unsplash.com/photo-1574201635302-388dd92a4c3f?w=400&h=400&fit=crop&auto=format",
+    category: "Women's Fashion",
+    description:
+      "Soft oversized sweater made from a warm knit blend, perfect for layering during colder months.",
+  },
+  {
+    id: "p-3",
+    name: "Stainless Steel Water Bottle",
+    price: 8.99,
+    originalPrice: 18.99,
+    rating: 4.8,
+    sold: 5400,
+    image: "https://images.unsplash.com/photo-1544003484-3cd181d17917?w=400&h=400&fit=crop&auto=format",
+    category: "Home & Kitchen",
+    description:
+      "Double-walled insulated bottle that keeps drinks cold for 24 hours or hot for 12 hours. Leak-proof lid included.",
+  },
+  {
+    id: "p-4",
+    name: "Men's Slim Fit Jacket",
+    price: 22.99,
+    originalPrice: 54.99,
+    rating: 4.4,
+    sold: 760,
+    image: "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&h=400&fit=crop&auto=format",
+    category: "Men's Fashion",
+    description:
+      "Water-resistant slim fit jacket with a breathable inner lining, designed for everyday wear.",
+  },
+  {
+    id: "p-5",
+    name: "LED Makeup Mirror",
+    price: 19.99,
+    originalPrice: 45.0,
+    rating: 4.5,
+    sold: 1500,
+    image: "https://images.unsplash.com/photo-1522337660859-02fbefca4702?w=400&h=400&fit=crop&auto=format",
+    category: "Beauty & Health",
+    description:
+      "Vanity mirror with adjustable LED lighting and 3 brightness modes, powered by USB.",
+  },
+  {
+    id: "p-6",
+    name: "Building Blocks Set",
+    price: 14.5,
+    originalPrice: 29.99,
+    rating: 4.7,
+    sold: 3200,
+    image: "https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=400&h=400&fit=crop&auto=format",
+    category: "Toys & Games",
+    description:
+      "300-piece creative building block set compatible with major brands, great for ages 6 and up.",
+  },
+  {
+    id: "p-7",
+    name: "Adjustable Dumbbell Set",
+    price: 34.99,
+    originalPrice: 79.99,
+    rating: 4.2,
+    sold: 410,
+    image: "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=400&h=400&fit=crop&auto=format",
+    category: "Sports & Outdoors",
+    description:
+      "Space-saving adjustable dumbbells with quick weight change dial, ideal for home workouts.",
+  },
+  {
+    id: "p-8",
+    name: "Dog Chew Toy Pack",
+    price: 9.49,
+    originalPrice: 21.0,
+    rating: 4.6,
+    sold: 2100,
+    image: "https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=400&h=400&fit=crop&auto=format",
+    category: "Pet Supplies",
+    description:
+      "Durable 5-piece chew toy set designed for medium to large dogs, made from non-toxic rubber.",
+  },
+  {
+    id: "p-9",
+    name: "Smart Fitness Watch",
+    price: 27.99,
+    originalPrice: 69.99,
+    rating: 4.4,
+    sold: 1800,
+    image: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=400&fit=crop&auto=format",
+    category: "Electronics",
+    description:
+      "Fitness tracker with heart rate monitoring, sleep tracking, and smartphone notifications.",
+  },
+  {
+    id: "p-10",
+    name: "Ceramic Non-Stick Pan Set",
+    price: 24.99,
+    originalPrice: 59.99,
+    rating: 4.5,
+    sold: 890,
+    image: "https://images.unsplash.com/photo-1584990347449-a0a1c0e0f5d6?w=400&h=400&fit=crop&auto=format",
+    category: "Home & Kitchen",
+    description:
+      "3-piece ceramic coated pan set with even heat distribution and comfortable heat-resistant handles.",
+  },
+  {
+    id: "p-11",
+    name: "Women's Running Shoes",
+    price: 21.99,
+    originalPrice: 49.99,
+    rating: 4.3,
+    sold: 1340,
+    image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=400&fit=crop&auto=format",
+    category: "Women's Fashion",
+    description:
+      "Lightweight breathable running shoes with cushioned soles for all-day comfort.",
+  },
+  {
+    id: "p-12",
+    name: "Men's Leather Wallet",
+    price: 11.99,
+    originalPrice: 26.99,
+    rating: 4.6,
+    sold: 2700,
+    image: "https://images.unsplash.com/photo-1627123424574-724758594e93?w=400&h=400&fit=crop&auto=format",
+    category: "Men's Fashion",
+    description:
+      "Genuine leather bifold wallet with RFID blocking technology and multiple card slots.",
+  },
+];
+
+export default products;
